@@ -1,0 +1,182 @@
+[
+  {
+    "id": "faq_001",
+    "disease_tag": "Tomato___Early_blight",
+    "source": "Agricultural Extension FAQ",
+    "text": "Tomato early blight is caused by the fungus Alternaria solani. It appears as dark brown spots with concentric rings forming a target-like pattern, usually on older lower leaves first. The disease spreads upward through the plant as it progresses. Management includes removing infected leaves immediately, applying copper-based or chlorothalonil fungicides every 7 to 10 days, and avoiding overhead irrigation. Crop rotation with non-solanaceous crops for at least 2 years is strongly recommended."
+  },
+  {
+    "id": "faq_002",
+    "disease_tag": "Tomato___Early_blight",
+    "source": "Agricultural Extension FAQ",
+    "text": "For early blight treatment, apply fungicides containing mancozeb, chlorothalonil, or copper hydroxide at first sign of infection. Begin applications when plants are young and conditions favor disease development — warm temperatures between 24 and 29 degrees Celsius with high humidity. Repeat every 7 days during wet weather and every 10 to 14 days during dry weather. Always spray the undersides of leaves where spores accumulate."
+  },
+  {
+    "id": "faq_003",
+    "disease_tag": "Tomato___Late_blight",
+    "source": "Agricultural Extension FAQ",
+    "text": "Tomato late blight is caused by Phytophthora infestans, the same pathogen responsible for the Irish potato famine. It produces large, irregular, water-soaked lesions on leaves that turn brown with a pale green border. White fuzzy sporulation appears on the underside of leaves in humid conditions. The disease can destroy an entire crop within days under favorable conditions. Remove and destroy all infected plant material immediately. Do not compost infected tissue."
+  },
+  {
+    "id": "faq_004",
+    "disease_tag": "Tomato___Late_blight",
+    "source": "Agricultural Extension FAQ",
+    "text": "Late blight control requires preventive fungicide applications before the disease appears. Use products containing metalaxyl, mefenoxam, or cymoxanil combined with a contact fungicide like mancozeb. Apply every 5 to 7 days during cool wet weather below 18 degrees Celsius. Systemic fungicides penetrate the leaf tissue while contact fungicides protect the surface. Always rotate fungicide classes to prevent resistance development."
+  },
+  {
+    "id": "faq_005",
+    "disease_tag": "Potato___Early_blight",
+    "source": "Agricultural Extension FAQ",
+    "text": "Potato early blight caused by Alternaria solani starts as small dark brown circular spots that expand with concentric rings on older leaves. Yellowing surrounds the lesions. The disease is favored by alternating wet and dry conditions. Management includes applying chlorothalonil or mancozeb fungicides every 7 to 14 days, maintaining adequate plant nutrition especially nitrogen, and destroying infected crop debris after harvest to reduce inoculum."
+  },
+  {
+    "id": "faq_006",
+    "disease_tag": "Potato___Late_blight",
+    "source": "Agricultural Extension FAQ",
+    "text": "Potato late blight management begins before planting. Use certified disease-free seed potatoes. Apply preventive fungicides when weather forecasts predict blight-favorable conditions — more than 10 hours of leaf wetness and temperatures between 10 and 20 degrees Celsius. Fungicides containing fluazinam, propamocarb, or mandipropamid provide systemic protection. Hill potatoes to protect tubers from spore wash-down. Destroy volunteers and cull piles as they harbor the pathogen."
+  },
+  {
+    "id": "faq_007",
+    "disease_tag": "Apple___Apple_scab",
+    "source": "Agricultural Extension FAQ",
+    "text": "Apple scab caused by Venturia inaequalis is the most economically important apple disease worldwide. It produces olive-green to brown velvety lesions on leaves and fruit. Primary infection occurs in spring during rainy periods when ascospores are released from overwintered leaf debris. Rake and destroy fallen leaves in autumn to break the disease cycle. Apply protective fungicides starting at green tip stage and continuing through petal fall every 7 to 10 days."
+  },
+  {
+    "id": "faq_008",
+    "disease_tag": "Apple___Apple_scab",
+    "source": "Agricultural Extension FAQ",
+    "text": "For apple scab treatment use fungicides containing myclobutanil, captan, or dodine. Myclobutanil and other DMI fungicides have curative activity up to 96 hours after infection. Captan is a broad-spectrum contact protectant. Mancozeb provides excellent protectant activity and is commonly tank-mixed with systemic products. Scout orchards weekly and keep records of infection periods to optimize spray timing."
+  },
+  {
+    "id": "faq_009",
+    "disease_tag": "Apple___Black_rot",
+    "source": "Agricultural Extension FAQ",
+    "text": "Apple black rot caused by Botryosphaeria obtusa infects fruit, leaves, and bark. Fruit symptoms begin as small purple spots that enlarge into brown rotted areas with concentric rings of black pycnidia. Leaf symptoms appear as frogeye spots with purple margins and tan centers. Prune out all dead and cankered wood as it serves as the primary inoculum source. Apply captan or thiophanate-methyl fungicides from pink through cover spray timings."
+  },
+  {
+    "id": "faq_010",
+    "disease_tag": "Grape___Black_rot",
+    "source": "Agricultural Extension FAQ",
+    "text": "Grape black rot caused by Guignardia bidwellii can cause complete crop loss in susceptible varieties during wet seasons. Berries show cream-colored spots that rapidly turn brown and shrivel into mummified raisin-like structures covered with black pycnidia. Remove mummified berries and infected canes before budbreak. Apply myclobutanil or tebuconazole fungicides from budbreak through veraison. The critical period for protection is bloom through 3 weeks after bloom."
+  },
+  {
+    "id": "faq_011",
+    "disease_tag": "Corn_(maize)___Common_rust_",
+    "source": "Agricultural Extension FAQ",
+    "text": "Corn common rust caused by Puccinia sorghi produces small golden to cinnamon-brown pustules on both leaf surfaces. Heavy infection causes premature leaf death and yield loss. The pathogen requires living host tissue to survive and does not overwinter in temperate regions — spores blow in from tropical areas each season. Plant resistant hybrids as the primary management strategy. Apply triazole fungicides like propiconazole or azoxystrobin if infection is severe before tasseling."
+  },
+  {
+    "id": "faq_012",
+    "disease_tag": "Corn_(maize)___Northern_Leaf_Blight",
+    "source": "Agricultural Extension FAQ",
+    "text": "Northern leaf blight of corn caused by Exserohilum turcicum produces long cigar-shaped grayish-green lesions 2.5 to 15 centimeters long on leaves. Disease is favored by moderate temperatures 18 to 27 degrees Celsius and extended leaf wetness. Losses are greatest when the disease develops before tasseling. Plant resistant hybrids with Ht genes. Rotate with non-host crops. Apply fungicides containing azoxystrobin or propiconazole at VT to R1 growth stage if disease is present above the ear leaf."
+  },
+  {
+    "id": "faq_013",
+    "disease_tag": "Tomato___Bacterial_spot",
+    "source": "Agricultural Extension FAQ",
+    "text": "Tomato bacterial spot caused by Xanthomonas species produces small water-soaked spots on leaves, stems, and fruit. Spots become dark brown with yellow halos on leaves and raised scab-like lesions on fruit. The pathogen spreads rapidly in warm rainy weather through rain splash and overhead irrigation. Use copper-based bactericides combined with mancozeb every 5 to 7 days. Use certified disease-free seed and transplants. Avoid working in fields when plants are wet."
+  },
+  {
+    "id": "faq_014",
+    "disease_tag": "Pepper,_bell___Bacterial_spot",
+    "source": "Agricultural Extension FAQ",
+    "text": "Pepper bacterial spot caused by Xanthomonas euvesicatoria produces water-soaked spots that turn brown with yellow halos on leaves and raised corky lesions on fruit reducing marketability. Management requires copper bactericides applied preventively every 5 to 7 days starting before disease appears. Copper resistance is common so rotate with streptomycin where permitted. Remove crop debris after harvest. Transplants should be inspected carefully for symptoms before planting."
+  },
+  {
+    "id": "faq_015",
+    "disease_tag": "Tomato___Septoria_leaf_spot",
+    "source": "Agricultural Extension FAQ",
+    "text": "Septoria leaf spot caused by Septoria lycopersici produces circular spots with dark brown borders and light gray centers containing tiny black dots which are pycnidia. The disease starts on lower leaves after fruit set and moves upward. It rarely kills plants but severe defoliation reduces fruit quality and exposes fruit to sunscald. Apply chlorothalonil or copper fungicides every 7 to 10 days. Remove affected leaves. Mulch to prevent soil splash."
+  },
+  {
+    "id": "faq_016",
+    "disease_tag": "Tomato___Leaf_Mold",
+    "source": "Agricultural Extension FAQ",
+    "text": "Tomato leaf mold caused by Passalora fulva thrives in high humidity environments especially in greenhouses. Pale green to yellow spots appear on upper leaf surfaces while olive-green to grayish-purple velvety fungal growth develops on corresponding lower surfaces. Improve air circulation by pruning suckers and spacing plants properly. Reduce humidity below 85 percent. Apply copper fungicides or chlorothalonil. Resistant varieties are available and most effective in greenhouse production."
+  },
+  {
+    "id": "faq_017",
+    "disease_tag": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "source": "Agricultural Extension FAQ",
+    "text": "Two-spotted spider mites on tomato cause stippling and bronzing of leaves by piercing cells and sucking out contents. Fine webbing is visible on undersides of heavily infested leaves. Hot dry conditions favor rapid population buildup — populations can double in 3 to 5 days. Avoid broad-spectrum insecticides that kill natural predators like predatory mites. Apply miticides such as abamectin or bifenazate. Overhead irrigation can reduce mite populations. Introduce predatory mites Phytoseiulus persimilis for biological control."
+  },
+  {
+    "id": "faq_018",
+    "disease_tag": "Tomato___Target_Spot",
+    "source": "Agricultural Extension FAQ",
+    "text": "Target spot of tomato caused by Corynespora cassiicola produces brown lesions with concentric rings resembling a target on leaves, stems, and fruit. The disease is favored by warm temperatures 25 to 30 degrees Celsius and high humidity. It is commonly confused with early blight but target spot lesions lack the yellow halo. Manage with azoxystrobin, chlorothalonil, or boscalid-based fungicides every 7 to 14 days. Remove plant debris after harvest."
+  },
+  {
+    "id": "faq_019",
+    "disease_tag": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "source": "Agricultural Extension FAQ",
+    "text": "Tomato yellow leaf curl virus is transmitted exclusively by the silverleaf whitefly Bemisia tabaci and cannot spread through contact or tools. Infected plants show upward leaf curling, yellowing of leaf margins, stunting, and drastically reduced fruit set. There is no cure once a plant is infected. Remove and destroy infected plants to reduce inoculum. Control whitefly populations using imidacloprid soil drenches at transplanting, reflective mulches to repel whiteflies, and sticky yellow traps for monitoring."
+  },
+  {
+    "id": "faq_020",
+    "disease_tag": "Tomato___Tomato_mosaic_virus",
+    "source": "Agricultural Extension FAQ",
+    "text": "Tomato mosaic virus spreads primarily through mechanical contact — contaminated hands, tools, and clothing. It produces light and dark green mottling on leaves, leaf distortion, and internal fruit browning. There is no chemical treatment for viral diseases. Wash hands with soap for at least 20 seconds before handling plants. Disinfect tools with 10 percent bleach solution or 70 percent alcohol. Remove and bag infected plants. Do not use tobacco products near tomato plants as tobacco mosaic virus infects tomatoes."
+  },
+  {
+    "id": "faq_021",
+    "disease_tag": "Orange___Haunglongbing_(Citrus_greening)",
+    "source": "Agricultural Extension FAQ",
+    "text": "Citrus greening also called Huanglongbing is caused by the bacterium Candidatus Liberibacter asiaticus and is transmitted by the Asian citrus psyllid. It is the most devastating citrus disease worldwide with no cure. Infected trees produce misshapen bitter fruit with green bottoms. Affected branches show yellowing in a blotchy asymmetric pattern called blotchy mottle. Management relies entirely on removing infected trees, protecting healthy trees with systemic insecticides to control psyllid populations, and planting certified disease-free nursery stock."
+  },
+  {
+    "id": "faq_022",
+    "disease_tag": "Strawberry___Leaf_scorch",
+    "source": "Agricultural Extension FAQ",
+    "text": "Strawberry leaf scorch caused by Diplocarpon earlianum produces small irregular purple spots that enlarge and merge giving leaves a scorched appearance. Unlike leaf scorch from drought, fungal leaf scorch has distinct lesion borders. The disease overwinters in infected leaves. Remove old foliage after harvest. Apply captan or myclobutanil fungicides in early spring as leaves emerge and repeat every 10 to 14 days through bloom. Plant in well-drained sites with good air circulation."
+  },
+  {
+    "id": "faq_023",
+    "disease_tag": "Peach___Bacterial_spot",
+    "source": "Agricultural Extension FAQ",
+    "text": "Bacterial spot of peach caused by Xanthomonas arboricola pv. pruni causes water-soaked lesions on leaves that turn brown with yellow halos and fall out giving a shot-hole appearance. Fruit shows sunken dark pits and cracking reducing marketability. The disease is worse in warm humid weather and on sandier soils with poor nutritional status. Apply copper bactericides at budbreak through shuck split. Oxytetracycline antibiotic sprays can be applied during bloom in areas where permitted."
+  },
+  {
+    "id": "faq_024",
+    "disease_tag": "Cherry_(including_sour)___Powdery_mildew",
+    "source": "Agricultural Extension FAQ",
+    "text": "Cherry powdery mildew caused by Podosphaera clandestina produces white powdery fungal growth on young leaves, shoots, and fruit. Infected leaves curl, turn yellow, and drop early. Fruit may be covered in white mycelium and become unmarketable. Unlike most fungal diseases, powdery mildew does not require free water for infection and thrives in warm dry conditions with high relative humidity. Apply sulfur or DMI fungicides like myclobutanil at first sign of infection and repeat every 7 to 14 days."
+  },
+  {
+    "id": "faq_025",
+    "disease_tag": "Squash___Powdery_mildew",
+    "source": "Agricultural Extension FAQ",
+    "text": "Powdery mildew of squash and cucurbits is caused by Podosphaera xanthii and Erysiphe cichoracearum. White powdery spots appear first on older leaves and expand to cover entire leaf surfaces. Severe infection causes early leaf death and reduces fruit quality. Apply potassium bicarbonate, neem oil, or sulfur fungicides at first sign of disease. DMI fungicides like myclobutanil provide systemic protection. Scout undersides of leaves where infection often starts. Resistant varieties are available."
+  },
+  {
+    "id": "faq_026",
+    "disease_tag": "Grape___Esca_(Black_Measles)",
+    "source": "Agricultural Extension FAQ",
+    "text": "Esca or black measles is a complex grapevine trunk disease caused by several wood-rotting fungi including Phaeomoniella chlamydospora and Phaeoacremonium species. Symptoms include interveinal leaf discoloration in a tiger-stripe pattern, berry spotting, and in apoplexy form rapid wilting and death of entire vines in summer heat. There is no effective chemical control once wood is infected. Prevent infection by making pruning cuts during dry weather, applying wound protectants immediately after pruning, and avoiding large pruning wounds."
+  },
+  {
+    "id": "faq_027",
+    "disease_tag": "general",
+    "source": "Agricultural Extension FAQ",
+    "text": "Integrated pest management for crop diseases combines cultural, biological, and chemical methods to reduce disease pressure while minimizing environmental impact. Cultural practices include crop rotation to break disease cycles, selecting resistant varieties, using certified disease-free planting material, maintaining proper plant spacing for air circulation, irrigating at the base of plants to keep foliage dry, and removing infected plant material promptly."
+  },
+  {
+    "id": "faq_028",
+    "disease_tag": "general",
+    "source": "Agricultural Extension FAQ",
+    "text": "Fungicide resistance management requires rotating between fungicide classes with different modes of action. FRAC codes classify fungicides by their biochemical target site. Strobilurins FRAC 11 should not be used more than twice per season on the same crop. DMI triazole fungicides FRAC 3 should be alternated with multi-site contact fungicides like mancozeb FRAC M3 or chlorothalonil FRAC M5 which have low resistance risk. Always read and follow label directions as the label is the law."
+  },
+  {
+    "id": "faq_029",
+    "disease_tag": "general",
+    "source": "Agricultural Extension FAQ",
+    "text": "Proper pesticide application technique improves efficacy and reduces off-target movement. Calibrate sprayer equipment before each season. Apply when wind speed is between 3 and 10 mph. Avoid application during rain or when rain is expected within 4 hours for contact fungicides. Add a spreader-sticker adjuvant to improve coverage on waxy leaf surfaces. Thorough coverage of both upper and lower leaf surfaces is essential for contact fungicides."
+  },
+  {
+    "id": "faq_030",
+    "disease_tag": "general",
+    "source": "Agricultural Extension FAQ",
+    "text": "Soil health and plant nutrition play critical roles in disease resistance. Plants deficient in calcium are more susceptible to bacterial diseases and fruit disorders. Potassium deficiency increases susceptibility to fungal pathogens. Excessive nitrogen promotes lush succulent growth that is more susceptible to many diseases. Conduct soil tests every 2 to 3 years and foliar nutrient tests to maintain optimal nutrition. Healthy well-nourished plants can often withstand moderate disease pressure."
+  }
+]

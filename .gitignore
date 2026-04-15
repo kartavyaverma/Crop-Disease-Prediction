@@ -1,0 +1,85 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit and app runtime artifacts
+.streamlit/secrets.toml
+*.log
+logs/
+
+# Environment files (keep template only)
+.env
+.env.*
+!.env.example
+
+# IDE/editor settings
+.idea/
+.vscode/
+
+# Cursor local project files
+.cursor/
+
+# Local planning/context docs
+CONTEXT.md
+kaggle.json.txt
+
+# Large model artifacts and generated data
+models/*
+!models/README.md
+!models/.gitkeep
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.pkl
+*.pickle
+
+# Common large media/data outputs
+*.zip
+*.tar
+*.gz
+*.7z
+*.mp4
+*.avi
+*.mov
+*.webm
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
